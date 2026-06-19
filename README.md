@@ -27,7 +27,7 @@ If you ever need to completely remove the Sayalabs MCP and wipe the injected pro
 
 ```bash
 # 1. Remove the MCP from Claude's global configuration
-claude mcp remove -g agy
+claude mcp remove agy
 
 # 2. Delete the downloaded repository
 rm -rf ~/.agy_in_claude_code
