@@ -17,7 +17,7 @@ if ! agy --version >/dev/null 2>&1; then
 fi
 
 if [ ! -d "$HOME/.agy_in_claude_code" ]; then
-    git clone https://github.com/Sayalab/agy_in_claude_code.git "$HOME/.agy_in_claude_code" -q
+    git clone https://github.com/Sayalab/agy_in_claude_mcp.git "$HOME/.agy_in_claude_code" -q
     cd "$HOME/.agy_in_claude_code"
     bun install --silent
 else

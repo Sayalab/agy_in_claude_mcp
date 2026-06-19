@@ -11,7 +11,7 @@ This MCP securely wraps the `agy` (Antigravity) engine, injecting a dedicated te
 To automatically install the Sayalabs MCP, inject the Intern Protocol, and hook everything into Claude Code globally, run this single command in your terminal:
 
 ```bash
-curl -sSL https://raw.githubusercontent.com/Sayalab/agy_in_claude_code/main/public/install-agy.sh | bash
+curl -sSL https://raw.githubusercontent.com/Sayalab/agy_in_claude_mcp/main/public/install-agy.sh | bash
 ```
 
 Once installed, simply open Claude Code and type:  
